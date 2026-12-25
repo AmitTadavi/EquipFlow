@@ -9,6 +9,7 @@ application-local.yml
 target/
 *.class
 *.jar
+!backend/.mvn/wrapper/maven-wrapper.jar
 *.war
 *.nar
 *.ear
