@@ -132,12 +132,13 @@ The Vite dev server proxies `/api` requests to `http://localhost:8082`.
 
 ## Screenshots
 
-Screenshots have not been captured yet. After running both services locally, capture and place PNGs under `docs/screenshots/` and link them here:
+### Login & Registration
+![EquipFlow Login Page](docs/screenshots/login-page.png)
 
-- Login & Public Tracking Lookup
-- Admin Operations Dashboard & Analytics
-- Equipment Inventory & Dispatch Assignments
-- Customer Rental Portal
+### Public Live Deployment Tracking
+![EquipFlow Live Deployment Tracking](docs/screenshots/tracking-page.png)
+
+*(Authenticated Admin Dashboard and Customer Portal screenshots can be added under `docs/screenshots/` after starting the backend with local MySQL credentials.)*
 
 ## Current Status & Planned Improvements
 
